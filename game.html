@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Game - Samantha Azure</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="top-nav">
+        <div class="top-nav-container">
+            <div class="top-nav-menu">
+                <a href="index.html" class="top-nav-link">Home</a>
+                <a href="hobbies.html" class="top-nav-link">Hobbies</a>
+                <a href="discover.html" class="top-nav-link">Discover</a>
+                <a href="resume.html" class="top-nav-link">Resume</a>
+                <a href="career.html" class="top-nav-link">Career</a>
+                <a href="game.html" class="top-nav-link active">Game</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="decorative-elements">
+        <div class="heart">💖</div>
+        <div class="heart">💕</div>
+        <div class="heart">💗</div>
+        <div class="heart">💝</div>
+        <div class="heart">💞</div>
+        <div class="sparkle">✨</div>
+        <div class="sparkle">⭐</div>
+        <div class="sparkle">💫</div>
+    </div>
+
+    <div class="container">
+        <header>
+            <h1>Interactive Game</h1>
+            <p class="subtitle">Flappy Unicorn - Memory Match Challenge</p>
+        </header>
+
+        <div class="instructions-section">
+            <h2>How to Play</h2>
+            <ul class="instructions-list">
+                <li>Click the "Play" button or tap/click anywhere on the game to start</li>
+                <li>Use the <strong>Space bar</strong> or <strong>Arrow Up</strong> key to make the unicorn fly up</li>
+                <li>You can also <strong>tap or click</strong> on the game screen to make the unicorn fly</li>
+                <li>Navigate through the rainbow gates without hitting the pipes or the edges</li>
+                <li>Each gate you pass through increases your score</li>
+                <li>Try to achieve the highest score possible!</li>
+                <li>The game will automatically play background music when you start</li>
+            </ul>
+        </div>
+
+        <div class="game-container">
+            <div class="game-shell" id="game">
+                <div class="clouds">
+                    <div class="cloud one"></div>
+                    <div class="cloud two"></div>
+                    <div class="cloud three"></div>
+                </div>
+                <div class="hud">
+                    <div class="score" id="score">0</div>
+                    <button class="btn" id="btnRestart" aria-label="Restart" style="display:none">Restart</button>
+                </div>
+                <canvas id="canvas" aria-label="Flappy Unicorn Game Canvas"></canvas>
+                <div class="center-overlay" id="overlay">
+                    <div class="card">
+                        <div class="title">Flappy Unicorn</div>
+                        <div class="subtitle-game">Glide through rainbow gates in a pink sky of clouds.</div>
+                        <div class="controls">Tap/Click • <span class="pill">Space</span> • <span class="pill">↑</span></div>
+                        <div style="height:10px"></div>
+                        <button class="btn" id="btnPlay">Play</button>
+                        <div style="height:12px"></div>
+                        <div class="controls" id="bestLabel" style="display:none"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>© 2025 Samantha Azure | Designed with 💕</p>
+        </div>
+    </div>
+
+    <!-- Audio elements -->
+    <audio id="backgroundMusic" loop>
+        <source src="Sound effects/Video-game.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="gameOverSound">
+        <source src="Sound effects/Game_over.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="js/game.js"></script>
+</body>
+</html>
